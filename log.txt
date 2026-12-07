@@ -1,11 +1,11 @@
-GitHub Actions 動作確認成功！実行日時 (JST): 2026-12-06 19:12:17
+GitHub Actions 動作確認成功！実行日時 (JST): 2026-12-07 20:19:17
 
 【MacBook Air M5 整備済製品 販売情報】
 1. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
    価格: 270,800円
    型番: FDVA4J/A
-   URL: https://www.apple.com/jp/shop/product/fdva4j/a?fnode=de8bcaa1ecc6232b303c4635e2a3d6e34f1c0efa337cfbf8f0e6f229bac3adf4f32f6fe199ac9e994ac4f0c5bd28a475703b0086b7474b87ffd71b2bdb80383b4457f59b00be1e6d1b46eadcb3810475
+   URL: https://www.apple.com/jp/shop/product/fdva4j/a?fnode=21b602c5cbed13fd741c2b1a79ee0e294c3c40f46ace87d4a1910e2c22b89e37c2fa338ca34e59449205d752618939d54835e8cb1cc3b7e3ca9d4fe32c93e93c6ae09510727764d22e7a1382b3773a56
 2. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
    価格: 270,800円
    型番: FDVT4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvt4j/a?fnode=de8bcaa1ecc6232b303c4635e2a3d6e34f1c0efa337cfbf8f0e6f229bac3adf4f32f6fe199ac9e994ac4f0c5bd28a475703b0086b7474b87ffd71b2bdb80383b4457f59b00be1e6d1b46eadcb3810475
+   URL: https://www.apple.com/jp/shop/product/fdvt4j/a?fnode=21b602c5cbed13fd741c2b1a79ee0e294c3c40f46ace87d4a1910e2c22b89e37c2fa338ca34e59449205d752618939d54835e8cb1cc3b7e3ca9d4fe32c93e93c6ae09510727764d22e7a1382b3773a56
