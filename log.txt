@@ -1,19 +1,19 @@
-GitHub Actions 動作確認成功！実行日時 (JST): 2026-12-14 00:51:03
+GitHub Actions 動作確認成功！実行日時 (JST): 2026-12-15 02:12:10
 
 【MacBook Air M5 整備済製品 販売情報】
 1. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
    価格: 270,800円
    型番: FDVA4J/A
-   URL: https://www.apple.com/jp/shop/product/fdva4j/a?fnode=89eaded3211ef5a74d018a11c0db45bf1675252a469ab9941591306da3c4b9bfda5924e2f60be8bfd794c141e614f9e03940eb059bc8df1deca3f3c99626af0246788f4031244018ffad53cb47024b78
+   URL: https://www.apple.com/jp/shop/product/fdva4j/a?fnode=9d84424cd4218c72a0e04b6ba6e074b0e07ce8734b381067b736540ff4913aa2621ad602b0ef4003a173440f43568c325e0207e8bece6e3201d599e1f343b873467efb92f85df258b6c9d351b49f3507
 2. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
    価格: 270,800円
    型番: FDVT4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvt4j/a?fnode=89eaded3211ef5a74d018a11c0db45bf1675252a469ab9941591306da3c4b9bfda5924e2f60be8bfd794c141e614f9e03940eb059bc8df1deca3f3c99626af0246788f4031244018ffad53cb47024b78
+   URL: https://www.apple.com/jp/shop/product/fdvt4j/a?fnode=9d84424cd4218c72a0e04b6ba6e074b0e07ce8734b381067b736540ff4913aa2621ad602b0ef4003a173440f43568c325e0207e8bece6e3201d599e1f343b873467efb92f85df258b6c9d351b49f3507
 3. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト
    価格: 408,800円
    型番: G1LY3J/A
-   URL: https://www.apple.com/jp/shop/product/g1ly3j/a?fnode=89eaded3211ef5a74d018a11c0db45bf1675252a469ab9941591306da3c4b9bfda5924e2f60be8bfd794c141e614f9e03940eb059bc8df1deca3f3c99626af0246788f4031244018ffad53cb47024b78
+   URL: https://www.apple.com/jp/shop/product/g1ly3j/a?fnode=9d84424cd4218c72a0e04b6ba6e074b0e07ce8734b381067b736540ff4913aa2621ad602b0ef4003a173440f43568c325e0207e8bece6e3201d599e1f343b873467efb92f85df258b6c9d351b49f3507
 4. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト
    価格: 527,800円
    型番: G1L54J/A
-   URL: https://www.apple.com/jp/shop/product/g1l54j/a?fnode=89eaded3211ef5a74d018a11c0db45bf1675252a469ab9941591306da3c4b9bfda5924e2f60be8bfd794c141e614f9e03940eb059bc8df1deca3f3c99626af0246788f4031244018ffad53cb47024b78
+   URL: https://www.apple.com/jp/shop/product/g1l54j/a?fnode=9d84424cd4218c72a0e04b6ba6e074b0e07ce8734b381067b736540ff4913aa2621ad602b0ef4003a173440f43568c325e0207e8bece6e3201d599e1f343b873467efb92f85df258b6c9d351b49f3507
