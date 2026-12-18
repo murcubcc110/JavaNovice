@@ -1,23 +1,11 @@
-GitHub Actions 動作確認成功！実行日時 (JST): 2026-12-17 17:18:13
+GitHub Actions 動作確認成功！実行日時 (JST): 2026-12-18 16:59:47
 
 【MacBook Air M5 整備済製品 販売情報】
 1. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
-   価格: 223,800円
-   型番: FDV94J/A
-   URL: https://www.apple.com/jp/shop/product/fdv94j/a?fnode=51e031bedffde3224395e709c7e18437e4742f39cb3feed4baf1bb646df3e19ad4386a03d4266572fa1a02d2ceefc42c5eb3bfa1d658c5ec22209b7ab6e102b19aef2c918b4246fe251d9355c0be7cd9
-2. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト
-   価格: 223,800円
-   型番: FDVH4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvh4j/a?fnode=51e031bedffde3224395e709c7e18437e4742f39cb3feed4baf1bb646df3e19ad4386a03d4266572fa1a02d2ceefc42c5eb3bfa1d658c5ec22209b7ab6e102b19aef2c918b4246fe251d9355c0be7cd9
-3. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
-   価格: 223,800円
-   型番: FDVQ4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvq4j/a?fnode=51e031bedffde3224395e709c7e18437e4742f39cb3feed4baf1bb646df3e19ad4386a03d4266572fa1a02d2ceefc42c5eb3bfa1d658c5ec22209b7ab6e102b19aef2c918b4246fe251d9355c0be7cd9
-4. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
    価格: 270,800円
    型番: FDVA4J/A
-   URL: https://www.apple.com/jp/shop/product/fdva4j/a?fnode=51e031bedffde3224395e709c7e18437e4742f39cb3feed4baf1bb646df3e19ad4386a03d4266572fa1a02d2ceefc42c5eb3bfa1d658c5ec22209b7ab6e102b19aef2c918b4246fe251d9355c0be7cd9
-5. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
+   URL: https://www.apple.com/jp/shop/product/fdva4j/a?fnode=41789fbe9e29878667ebfd8a5dc3bafdda80850b057d9de31443a0f1c54ed5c744edd04dfe8903f5d3b8b277b3f32b8f39dd7d31732c2954eb1258cea38117414e09be47f7cee64fd1162d634924b573
+2. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
    価格: 270,800円
    型番: FDVT4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvt4j/a?fnode=51e031bedffde3224395e709c7e18437e4742f39cb3feed4baf1bb646df3e19ad4386a03d4266572fa1a02d2ceefc42c5eb3bfa1d658c5ec22209b7ab6e102b19aef2c918b4246fe251d9355c0be7cd9
+   URL: https://www.apple.com/jp/shop/product/fdvt4j/a?fnode=41789fbe9e29878667ebfd8a5dc3bafdda80850b057d9de31443a0f1c54ed5c744edd04dfe8903f5d3b8b277b3f32b8f39dd7d31732c2954eb1258cea38117414e09be47f7cee64fd1162d634924b573
