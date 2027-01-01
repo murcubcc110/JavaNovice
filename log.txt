@@ -1,75 +1,67 @@
-GitHub Actions 動作確認成功！実行日時 (JST): 2026-12-31 18:13:09
+GitHub Actions 動作確認成功！実行日時 (JST): 2027-01-01 18:37:32
 
 【MacBook Air M5 整備済製品 販売情報】
-1. 13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スターライト
-   価格: 189,800円
-   型番: FDHA4J/A
-   URL: https://www.apple.com/jp/shop/product/fdha4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-2. 13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー
+1. 13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - シルバー
    価格: 189,800円
    型番: FDH74J/A
-   URL: https://www.apple.com/jp/shop/product/fdh74j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-3. 13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - ミッドナイト
+   URL: https://www.apple.com/jp/shop/product/fdh74j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+2. 13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スターライト
    価格: 189,800円
-   型番: FDHE4J/A
-   URL: https://www.apple.com/jp/shop/product/fdhe4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-4. 13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー
+   型番: FDHA4J/A
+   URL: https://www.apple.com/jp/shop/product/fdha4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+3. 13インチMacBook Air [整備済製品] 10コアCPUと8コアGPUを搭載したApple M5チップ - スカイブルー
    価格: 189,800円
    型番: FDHH4J/A
-   URL: https://www.apple.com/jp/shop/product/fdhh4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-5. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
+   URL: https://www.apple.com/jp/shop/product/fdhh4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+4. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
    価格: 223,800円
    型番: FDV94J/A
-   URL: https://www.apple.com/jp/shop/product/fdv94j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-6. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト
+   URL: https://www.apple.com/jp/shop/product/fdv94j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+5. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト
    価格: 223,800円
    型番: FDVD4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvd4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-7. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト
+   URL: https://www.apple.com/jp/shop/product/fdvd4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+6. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト
    価格: 223,800円
    型番: FDVH4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvh4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-8. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
+   URL: https://www.apple.com/jp/shop/product/fdvh4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+7. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
    価格: 223,800円
    型番: FDVQ4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvq4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-9. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
+   URL: https://www.apple.com/jp/shop/product/fdvq4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+8. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
    価格: 236,800円
    型番: FDH84J/A
-   URL: https://www.apple.com/jp/shop/product/fdh84j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-10. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト
+   URL: https://www.apple.com/jp/shop/product/fdh84j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+9. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト
    価格: 236,800円
    型番: FDHC4J/A
-   URL: https://www.apple.com/jp/shop/product/fdhc4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-11. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト
+   URL: https://www.apple.com/jp/shop/product/fdhc4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+10. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト
    価格: 236,800円
    型番: FDHF4J/A
-   URL: https://www.apple.com/jp/shop/product/fdhf4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-12. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
+   URL: https://www.apple.com/jp/shop/product/fdhf4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+11. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
    価格: 236,800円
    型番: FDHJ4J/A
-   URL: https://www.apple.com/jp/shop/product/fdhj4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-13. 13インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト
-   価格: 236,800円
-   型番: G1L61J/A
-   URL: https://www.apple.com/jp/shop/product/g1l61j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-14. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
+   URL: https://www.apple.com/jp/shop/product/fdhj4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+12. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - シルバー
    価格: 270,800円
    型番: FDVA4J/A
-   URL: https://www.apple.com/jp/shop/product/fdva4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-15. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト
+   URL: https://www.apple.com/jp/shop/product/fdva4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+13. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト
    価格: 270,800円
    型番: FDVE4J/A
-   URL: https://www.apple.com/jp/shop/product/fdve4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-16. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト
+   URL: https://www.apple.com/jp/shop/product/fdve4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+14. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - ミッドナイト
    価格: 270,800円
    型番: FDVK4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvk4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-17. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
+   URL: https://www.apple.com/jp/shop/product/fdvk4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+15. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スカイブルー
    価格: 270,800円
    型番: FDVT4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvt4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
-18. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト
+   URL: https://www.apple.com/jp/shop/product/fdvt4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
+16. 15インチMacBook Air [整備済製品] 10コアCPUと10コアGPUを搭載したApple M5チップ - スターライト
    価格: 301,800円
    型番: FDVF4J/A
-   URL: https://www.apple.com/jp/shop/product/fdvf4j/a?fnode=cdf203353ac1a805f619365dc5fcbffd4e60cac7455ec3d7902fffce3d9defa1626571204a0c179d45b6b49aefef596c116a81d2bc43d1fd51411a0056c6c6de1f6079564f11577adcebd3d8d594ca14
+   URL: https://www.apple.com/jp/shop/product/fdvf4j/a?fnode=552af8c98004e1400930e0b4379751246e59e4199c70837736d0b39574319c8576f625aa1e9889a6eb607caee140d3ffff77f622b6bbfae62649b5e9010d37dc0b5580e43e15bd0234543714cc084c5c
